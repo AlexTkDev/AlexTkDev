@@ -18,9 +18,9 @@
       </a>
     </td>
     <td valign="middle">
-      <strong><a href="https://github.com/AlexTkDev/MacOSCleaner">MacOSCleaner</a></strong> · <a href="https://alextkdev.github.io/MacOSCleaner/">Website</a> · <a href="https://github.com/AlexTkDev/MacOSCleaner/releases/latest">Download</a><br>
-      Native, privacy-first macOS utility for Apple Silicon (macOS 26+), built with Swift 6, SwiftUI, and AppKit. Combines smart cleanup across 41 categories, deep app uninstall with leftover detection (30 evidence signals and 2,640 known paths), disk analysis, duplicate finder, process and startup management, and privacy inspection. Safety-focused design with protected paths, review-before-delete, Trash by default, and no telemetry. Includes on-device Apple Foundation Models and 14 languages.<br>
-      <code>Swift 6</code> <code>SwiftUI</code> <code>AppKit</code> <code>Foundation Models</code> <code>macOS</code>
+      <strong><a href="https://github.com/AlexTkDev/MacOSCleaner">MacOSCleaner</a></strong> · <a href="https://alextkdev.github.io/MacOSCleaner/">Website</a> · <a href="https://github.com/AlexTkDev/MacOSCleaner/releases/latest">Download</a><br><br>
+      Native, privacy-first macOS utility for Apple Silicon (macOS 26+), built with Swift 6, SwiftUI, and AppKit. Combines smart cleanup across 41 categories, deep app uninstall with leftover detection (30 evidence signals and 2,640 known paths), disk analysis, duplicate finder, process and startup management, and privacy inspection. Safety-focused design with protected paths, review-before-delete, Trash by default, and no telemetry. Includes on-device Apple Foundation Models and 14 languages.<br><br>
+      <code>Swift 6</code>&nbsp;&nbsp;<code>SwiftUI</code>&nbsp;&nbsp;<code>AppKit</code>&nbsp;&nbsp;<code>Foundation Models</code>&nbsp;&nbsp;<code>macOS</code>
     </td>
   </tr>
 </table>
