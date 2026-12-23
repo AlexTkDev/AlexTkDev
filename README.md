@@ -41,8 +41,8 @@ Tools I built for problems I kept running into:
 * **[ipython-console-to-VScode](https://github.com/AlexTkDev/ipython-console-to-VScode)** - Interactive IPython console for Odoo inside VS Code, with a PyCharm-style REPL, preloaded models, and live environment inspection.  
   `Python` `IPython` `VS Code` `Odoo`
 
-* **[a1707-ubuntu-installer](https://github.com/AlexTkDev/a1707-ubuntu-installer)** - Ubuntu installer and kernel driver patches for MacBook Pro A1707 (Touch Bar, audio, Wi-Fi, and GPU switching).  
-  `Shell` `Ubuntu` `Linux Kernel` `DKMS`
+* **[a1707-ubuntu-installer](https://github.com/AlexTkDev/a1707-ubuntu-installer)** - Offline-first, modular Ubuntu installer and hardware recovery toolkit for MacBook Pro 15" 2017 (A1707). Restores Wi-Fi, Cirrus Logic audio, T1 Touch Bar, touchpad, camera, power and fan control; adds SMC battery charge limiting, Retina ColorSync display profiles, and read access to macOS APFS partitions. Includes bundled firmware and DKMS packages for clean USB installs without internet, phased installation, dry-run mode, read-only diagnostics, automated repairs, rollback, and hardware log collection.  
+  `Bash` `Ubuntu 26.04` `Linux Kernel` `DKMS` `Hardware Diagnostics` `System Recovery`
 
 ---
 
